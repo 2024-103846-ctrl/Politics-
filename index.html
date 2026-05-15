@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power, State, and Society: The Philippine Political Landscape</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,700;1,400&display=swap');
+        
+        :root {
+            --primary-dark: #0f172a;
+            --accent-blue: #2563eb;
+            --crit-red: #991b1b;
+            --bg-paper: #ffffff;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            scroll-behavior: smooth;
+            background-color: #f1f5f9;
+            color: #1e293b;
+        }
+
+        h1, h2, h3, h4 { font-family: 'Lora', serif; }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            border-right: 1px solid #e2e8f0;
+        }
+
+        .academic-section {
+            background: white;
+            padding: 5rem;
+            margin-bottom: 4rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            border: 1px solid #e2e8f0;
+            line-height: 1.8;
+        }
+
+        .lesson-callout {
+            background: #fef2f2;
+            border-left: 6px solid var(--crit-red);
+            padding: 2.5rem;
+            margin: 3rem 0;
+            border-radius: 0 0.5rem 0.5rem 0;
+        }
+
+        .term-definition {
+            font-weight: 800;
+            color: var(--primary-dark);
+            border-bottom: 2px solid #3b82f6;
+        }
+
+        .quiz-option {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            border: 2px solid #334155;
+        }
+
+        .quiz-option:hover {
+            background-color: #1e293b;
+            border-color: #3b82f6;
+            transform: translateX(10px);
+        }
+
+        .rationale {
+            display: none;
+            animation: slideDown 0.4s ease-out forwards;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .active-nav {
+            border-right: 4px solid var(--accent-blue);
+            background: #f1f5f9;
+            font-weight: 800;
+            color: var(--accent-blue);
+        }
+
+        p { margin-bottom: 1.5rem; }
+
+        .indent-academic { text-indent: 2rem; }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 1rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Desktop Navigation -->
+    <aside class="hidden lg:block fixed inset-y-0 left-0 w-80 glass-nav overflow-y-auto z-50">
+        <div class="p-8 border-b">
+            <h1 class="text-2xl font-bold text-slate-900 leading-tight">Power, State, and Society</h1>
+            <p class="text-[10px] uppercase tracking-[0.2em] text-slate-500 mt-3 font-black text-center">Political Science E-Module</p>
+        </div>
+        <nav class="p-6 space-y-2">
+            <a href="#foundations" class="nav-item block p-4 rounded-xl text-sm transition-all hover:bg-slate-100">I. Foundations & Constitutionalism</a>
+            <a href="#triad" class="nav-item block p-4 rounded-xl text-sm transition-all hover:bg-slate-100">II. The Triad of Critical Theory</a>
+            <a href="#structure" class="nav-item block p-4 rounded-xl text-sm transition-all hover:bg-slate-100">III. Formal Government Structure</a>
+            <a href="#sovereignty" class="nav-item block p-4 rounded-xl text-sm transition-all hover:bg-slate-100">IV. Sovereignty & Global Realities</a>
+            <a href="#ideologies" class="nav-item block p-4 rounded-xl text-sm transition-all hover:bg-slate-100">V. Ideologies & Mass Struggles</a>
+            <a href="#quiz-section" class="nav-item block p-4 rounded-xl text-sm font-bold text-blue-700 bg-blue-50 border border-blue-100 mt-6">VI. 10-Question Application Quiz</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="lg:ml-80 min-h-screen">
+        
+        <!-- Hero Header -->
+        <header class="bg-slate-900 text-white p-16 lg:p-32 relative overflow-hidden">
+            <div class="max-w-4xl relative z-10">
+                <div class="flex items-center gap-4 mb-6">
+                    <span class="h-px w-12 bg-blue-500"></span>
+                    <span class="text-blue-400 font-black tracking-widest text-xs uppercase">E-Module</span>
+                </div>
+                <h1 class="text-6xl lg:text-8xl font-bold mb-8 leading-[1.1]">The Philippine <br><span class="italic font-light text-slate-400">Political Landscape</span></h1>
+                <p class="text-xl text-slate-300 max-w-3xl leading-relaxed font-light">
+                    An expansive study on the dialectics of power, the structural roots of underdevelopment, and the legal frameworks governing the Republic.
+                </p>
+            </div>
+            <div class="absolute right-[-10%] top-[-10%] opacity-5 text-[30rem] font-black pointer-events-none select-none">PILIPINAS</div>
+        </header>
+
+        <div class="p-8 lg:p-20 max-w-6xl mx-auto">
+
+            <!-- SECTION I: Foundations -->
+            <section id="foundations" class="academic-section scroll-mt-20">
+                <h2 class="text-4xl font-bold text-slate-900 mb-10 border-b-4 border-blue-600 pb-4 inline-block">I. Foundations of the State & the 1987 Constitution</h2>
+                
+                <div class="text-lg text-slate-700">
+                    <p class="indent-academic">To understand the Philippine polity, we must first define the <span class="term-definition">State</span> as a legal and political abstraction. Unlike a "nation," which is a cultural and ethnic identity, the State is defined by four indispensable elements: <strong>People</strong> (the vibrant, diverse citizenry), <strong>Territory</strong> (the 7,641 islands and their surrounding waters), <strong>Government</strong> (the administrative machinery), and <strong>Sovereignty</strong> (the supreme power of the state to command and be obeyed, free from external interference).</p>
+
+                    <p class="indent-academic">In the Philippines, the current expression of statehood is governed by the <strong>1987 Constitution</strong>. It is imperative to view this document not merely as a set of rules, but as a <span class="italic">historical document of resistance</span>. Drafted after the 1986 EDSA People Power Revolution, it serves as a structural antithesis to the 1973 Constitution, which enabled the consolidation of power under the previous regime. Every provision in the 1987 charter—from the term limits of the President to the expanded powers of the Supreme Court—was written to ensure that the horrors of authoritarianism would never be repeated.</p>
+
+                    <p class="indent-academic">The Constitution prioritizes human rights as the core of governance. This is evident in Article II, which declares that "the state values the dignity of every human person and guarantees full respect for human rights." This isn't just rhetoric; it is a mandate for the state to act as the protector, rather than the predator, of its people.</p>
+
+                    <div class="lesson-callout">
+                        <h4 class="font-black text-crit-red uppercase text-sm tracking-widest mb-4 italic flex items-center gap-2">
+                            <i class="fas fa-exclamation-triangle"></i> The Instructional Lesson
+                        </h4>
+                        <p class="text-slate-900 font-bold text-xl leading-snug">The Bill of Rights (Article III) is the primary defensive shield of the citizen. In the Philippine context, where state agencies have historically been used for suppression, the Bill of Rights functions as a "Cease and Desist" order against state overreach. It establishes that the power of the State stops where the fundamental dignity of the human person begins.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION II: The Triad -->
+            <section id="triad" class="academic-section scroll-mt-20">
+                <h2 class="text-4xl font-bold text-slate-900 mb-10 border-b-4 border-red-700 pb-4 inline-block">II. The Triad of Critical Theory (The MLM Lens)</h2>
+                
+                <div class="text-lg text-slate-700">
+                    <p class="indent-academic">To move beyond superficial political analysis, we employ the <span class="term-definition">Marxist-Leninist-Maoist (MLM)</span> framework. This lens focuses on the "base and superstructure" of society, arguing that the political problems we see on the surface are rooted in deep-seated economic contradictions. In the Philippines, this is identified through three "Basic Problems."</p>
+
+                    <!-- VIDEO INTEGRATION -->
+                    <div class="my-12">
+                        <h4 class="text-xs font-black uppercase tracking-widest text-red-600 mb-4 italic">Case Study: Visualizing the Three Basic Problems</h4>
+                        <div class="video-container">
+                            <iframe src="https://www.youtube.com/embed/j_k_k-bHigM" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                        </div>
+                        <p class="mt-4 text-sm text-slate-500 italic">Analysis: Use the concepts below to dissect the socio-political conditions presented in the video.</p>
+                    </div>
+
+                    <div class="space-y-12 my-10">
+                        <div class="border-l-4 border-slate-200 pl-8">
+                            <h4 class="text-2xl font-black text-slate-900 mb-4">1. Imperialism (Neo-colonialism)</h4>
+                            <p>Imperialism in the Philippines is not the physical presence of a colonial governor, but the dominance of <span class="italic">Foreign Monopoly Capitalism</span>. It is the condition where our economic policies—such as liberalization, deregulation, and privatization—are dictated by foreign powers and international financial institutions. This ensures that the Philippines remains a "semi-colony": a provider of cheap raw materials and labor, and a dumping ground for finished foreign goods, effectively killing the dream of national industrialization.</p>
+                        </div>
+
+                        <div class="border-l-4 border-slate-200 pl-8">
+                            <h4 class="text-2xl font-black text-slate-900 mb-4">2. Bureaucratic Capitalism</h4>
+                            <p>This is the phenomenon where the government is run like a private business for the benefit of the ruling elite. In this system, politicians (Bureaucrat Capitalists) utilize their public offices to secure government contracts, protect their business monopolies, and accumulate wealth. Corruption is not a "glitch" in the system; it is the <strong>operating system</strong> itself. The state becomes an instrument used by the powerful to maintain their economic status while masking it under the guise of public service.</p>
+                        </div>
+
+                        <div class="border-l-4 border-slate-200 pl-8">
+                            <h4 class="text-2xl font-black text-slate-900 mb-4">3. Feudalism & Semi-Feudalism</h4>
+                            <p>Despite the presence of glass skyscrapers in Makati, the Philippine countryside remains trapped in <strong>Feudalism</strong>. This is characterized by the monopoly of vast tracts of land by a few "haciendero" families. The majority of Filipino farmers are landless, forced into exploitative "share-cropping" or "debt-bondage" arrangements. Semi-feudalism describes how this backward agricultural base is integrated into the global capitalist market, preventing the peasantry from achieving self-sufficiency and the nation from achieving food security.</p>
+                        </div>
+                    </div>
+
+                    <div class="lesson-callout bg-slate-900 text-white border-red-600">
+                        <h4 class="font-black text-red-500 uppercase text-sm tracking-widest mb-4 italic">The Structural Root Lesson</h4>
+                        <p class="font-medium text-lg leading-relaxed">Theory translated to reality: These three factors are cited as the <strong>root causes</strong> of the decades-long armed conflict in the Philippines. The state views the insurgency as a "peace and order" problem, but critical theory argues it is a "social justice" problem. As long as land monopoly, foreign dominance, and corrupt governance persist, poverty and civil unrest will remain inevitable.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION III: Formal Government Structure -->
+            <section id="structure" class="academic-section scroll-mt-20">
+                <h2 class="text-4xl font-bold text-slate-900 mb-10 border-b-4 border-blue-600 pb-4 inline-block">III. Formal Government Structure</h2>
+                
+                <div class="space-y-12 text-lg text-slate-700">
+                    <div>
+                        <h3 class="text-3xl font-black text-slate-900 mb-6 flex items-center gap-3">
+                            <i class="fas fa-gavel text-blue-600"></i> The Executive Branch
+                        </h3>
+                        <p class="indent-academic">The Executive branch is led by the President, who serves as both the Head of State and the Head of Government. The President's primary duty is to "ensure that the laws be faithfully executed." This branch manages the vast bureaucracy and the armed forces. Under the 1987 Constitution, the President is limited to a single six-year term to prevent the entrenchment of power. However, the President retains significant "Ordinance Power," allowing them to issue executive orders and proclamations that carry the force of law.</p>
+                        <p class="indent-academic">The executive's power is checked by the "Power of the Purse" held by Congress and "Judicial Review" held by the Courts. For example, while the President is the Commander-in-Chief, the declaration of Martial Law is subject to review by the Supreme Court and can be revoked by a joint session of Congress.</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-black text-slate-900 mb-6 flex items-center gap-3">
+                            <i class="fas fa-university text-blue-600"></i> The Legislative Branch
+                        </h3>
+                        <p class="indent-academic">The Philippine Congress is bicameral, consisting of the Senate and the House of Representatives. Their core function is the creation of laws, but their most potent weapon is the <strong>Power of the Purse</strong>. No money can be spent by the government unless it is approved by Congress in the General Appropriations Act (GAA). This gives the legislature the power to prioritize certain social services or, conversely, to starve agencies of funding.</p>
+                        <p class="indent-academic">Congress also holds the power of <strong>Impeachment</strong>, which serves as the ultimate check on the President, the Vice-President, and members of the Supreme Court. Furthermore, the Senate's power to "concur" in treaties ensures that the Executive does not enter into international agreements that are detrimental to the national interest without public scrutiny through their representatives.</p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-3xl font-black text-slate-900 mb-6 flex items-center gap-3">
+                            <i class="fas fa-balance-scale text-blue-600"></i> The Judicial Branch
+                        </h3>
+                        <p class="indent-academic">The Judiciary, led by the Supreme Court, is the final arbiter of legal disputes. Its most vital role is <strong>Judicial Review</strong>: the power to declare a law, treaty, or executive act unconstitutional. The 1987 Constitution granted the Court "Expanded Jurisdiction," meaning it can look into "grave abuse of discretion" by any branch of government—a direct response to the era when the courts were often forced to stay silent during political crises.</p>
+                        <p class="indent-academic">The independence of the judiciary is protected through fiscal autonomy and the Judicial and Bar Council (JBC), which screens appointees to avoid purely political placements. However, the translation to reality often shows a tension between the "letter of the law" and the "political pressure" exerted by the appointing authority, highlighting the ongoing struggle for true judicial independence.</p>
+                    </div>
+
+                    <div class="p-10 bg-slate-50 border-2 border-slate-200 rounded-3xl">
+                        <h4 class="text-2xl font-black text-slate-900 mb-4 uppercase tracking-tighter">Local Governance & The Barangay</h4>
+                        <p>The <strong>Local Government Code of 1991</strong> decentralized power, creating Provinces, Cities, Municipalities, and Barangays. The <strong>Barangay</strong> is the smallest political unit but arguably the most important. It is the "front line" of governance—where the citizen meets the state. It handles local disputes through the <span class="italic">Katarungang Pambarangay</span> (Barangay Justice System) and implements national programs at the grassroots level.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION IV: Sovereignty -->
+            <section id="sovereignty" class="academic-section scroll-mt-20">
+                <h2 class="text-4xl font-bold text-slate-900 mb-10 border-b-4 border-blue-600 pb-4 inline-block">IV. International Relations & Sovereignty</h2>
+                
+                <div class="text-lg text-slate-700">
+                    <p class="indent-academic">Sovereignty is the supreme power of the state to manage its internal affairs and represent itself externally. In the Philippines, the most pressing challenge to sovereignty is found in the <strong>West Philippine Sea</strong>. The 2016 Arbitral Ruling by the Permanent Court of Arbitration in The Hague is a landmark legal victory for the Republic. It invalidated the "Nine-Dash Line" and affirmed that the Philippines has exclusive sovereign rights over its 200-nautical-mile Exclusive Economic Zone (EEZ).</p>
+
+                    <p class="indent-academic">The reality of the situation, however, is a classic case of <span class="italic">Realpolitik</span>. Despite the legal victory, the Philippines faces an asymmetrical challenge from a global superpower. This has forced the government into a delicate balancing act: asserting legal claims while maintaining diplomatic channels and economic ties. This tension reflects the broader global struggle for maritime security and the enforcement of the United Nations Convention on the Law of the Sea (UNCLOS).</p>
+
+                    <div class="lesson-callout border-blue-600 bg-blue-50">
+                        <h4 class="font-black text-blue-800 uppercase text-sm tracking-widest mb-4 italic">The Sovereignty Lesson</h4>
+                        <p class="text-slate-900 font-bold text-xl leading-snug">National Sovereignty is not just a piece of paper; it requires the capacity to defend it. The tension between "Diplomatic Pragmatism" and "Territorial Integrity" highlights the vulnerability of small states in a world where "might" often attempts to override "right."</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION V: Ideologies -->
+            <section id="ideologies" class="academic-section scroll-mt-20">
+                <h2 class="text-4xl font-bold text-slate-900 mb-10 border-b-4 border-slate-900 pb-4 inline-block">V. Political Ideologies & Mass Movements</h2>
+                
+                <div class="text-lg text-slate-700">
+                    <p class="indent-academic">Political ideologies provide the "why" behind political action. In the Philippines, the spectrum is dominated by three main currents:</p>
+                    
+                    <ul class="list-none space-y-6 my-8">
+                        <li class="pl-6 border-l-4 border-blue-500"><strong>Liberalism:</strong> Focuses on individual rights, free markets, and constitutional democracy. This is the ideology of the 1987 Constitution and the traditional "center" of PH politics.</li>
+                        <li class="pl-6 border-l-4 border-slate-400"><strong>Conservatism:</strong> Emphasizes order, traditional values, and the maintenance of the status quo. In PH, this is often tied to religious influence and elite preservation.</li>
+                        <li class="pl-6 border-l-4 border-red-600"><strong>MLM (Marxism-Leninism-Maoism):</strong> Focuses on class struggle, anti-imperialism, and the radical restructuring of society. It views formal elections as "parliamentary illusions" and advocates for mass-based mobilization.</li>
+                    </ul>
+
+                    <p class="indent-academic">A critical distinction must be made between <strong>Elite-led Political Parties</strong> and <strong>Mass-based Sectoral Organizations</strong>. Most PH political parties are "parties of personalities" or "names"—they lack clear platforms and change members based on who is in power (turncoatism). In contrast, mass-based organizations (like labor unions, peasant groups, and student alliances) are built around "sectoral struggles." These groups view the street and the community as more important political arenas than the halls of Congress.</p>
+                </div>
+            </section>
+
+            <!-- 10-QUESTION APPLICATION QUIZ -->
+            <section id="quiz-section" class="scroll-mt-20 mb-32">
+                <div class="bg-slate-900 text-white p-12 lg:p-20 rounded-[3rem] shadow-2xl relative overflow-hidden">
+                    <div class="relative z-10">
+                        <h2 class="text-5xl font-black mb-4">Final Assessment</h2>
+                        <p class="text-slate-400 text-xl mb-16 italic font-light">Bridge theory and practice. Evaluate the following scenarios carefully.</p>
+
+                        <div id="quiz-container" class="space-y-16">
+                            
+                            <!-- Q1 -->
+                            <div class="quiz-item" data-correct="0">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">1. A new administration orders the "preventive detention" of activist leaders for 30 days without trial, citing an "unnamed threat to national security." Which constitutional shield is most directly under attack?</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Article III, Section 1 (The Right to Due Process)</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Article II (Social Justice Principles)</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">The Local Government Code</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> Due process is the ultimate legal protection against arbitrary state power. The state cannot deprive a person of liberty without a "day in court" and a specific legal charge.
+                                </div>
+                            </div>
+
+                            <!-- Q2 -->
+                            <div class="quiz-item" data-correct="1">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">2. A foreign mining company is allowed to bypass local environmental laws after the host government receives a massive "development loan" from the company's home country. This scenario illustrates:</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">National Industrialization</button>
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Imperialism / Neo-colonialism</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Bureaucratic Efficiency</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> This is a classic case where a foreign entity uses economic leverage (the loan) to dictate internal policies (environmental standards), prioritising foreign profit over national safety.
+                                </div>
+                            </div>
+
+                            <!-- Q3 -->
+                            <div class="quiz-item" data-correct="2">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">3. A high-ranking Senator pushes for a law that subsidizes a specific industry where their spouse owns the dominant monopoly. This is a manifestation of:</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Feudalism</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Legislative Oversight</button>
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Bureaucratic Capitalism</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> This demonstrates the use of political machinery (law-making) to protect and expand private capital—the definition of bureaucrat capitalism.
+                                </div>
+                            </div>
+
+                            <!-- Q4 -->
+                            <div class="quiz-item" data-id="4">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">4. A farmer in Central Luzon pays 50% of their harvest to a landlord and is forbidden from selling the land, despite working on it for three generations. This describes:</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Feudalism / Land Monopoly</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Agrarian Liberalism</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Corporate Farming</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> Feudalism in the PH is defined by landlord-tenant relations where the producer (peasant) is tied to the land through exploitative debt or sharing systems.
+                                </div>
+                            </div>
+
+                            <!-- Q5 -->
+                            <div class="quiz-item" data-id="5">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">5. The President declares a state of emergency to bypass public bidding for a billion-peso project. Which branch has the power of "Judicial Review" to question this act?</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">The Legislative Branch</button>
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">The Judicial Branch (Supreme Court)</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">The Commission on Audit</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> Judicial Review allows the courts to check the constitutionality of any executive act, especially when it involves potential abuse of emergency powers.
+                                </div>
+                            </div>
+
+                            <!-- Q6 -->
+                            <div class="quiz-item" data-id="6">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">6. A group of fishermen is harassed in the West Philippine Sea. The government files a formal protest citing the 2016 Arbitral Ruling. What is the goal of this citation?</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Affirming Sovereign Rights over the EEZ</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Declaring War under Article VI</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Annexing new territory</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> The 2016 ruling affirms that the area is part of the Philippines' Exclusive Economic Zone, giving the PH sole legal right to its resources.
+                                </div>
+                            </div>
+
+                            <!-- Q7 -->
+                            <div class="quiz-item" data-id="7">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">7. If Congress refuses to pass the President's proposed budget, forcing the government to use the previous year's budget, which power are they exercising?</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Legislative Veto</button>
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">The Power of the Purse</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Executive Impoundment</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> The Power of the Purse is the primary legislative check, ensuring the Executive cannot spend public money without legislative authorization.
+                                </div>
+                            </div>
+
+                            <!-- Q8 -->
+                            <div class="quiz-item" data-id="8">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">8. A "People's Organization" petitions for land reform in a province where they have been share-croppers for decades. This organization represents:</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">A Mass-based Sectoral Struggle</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">An Elite-led Political Party</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">A Bureaucratic Capitalist Interest</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> Mass-based organizations focus on long-term sectoral interests (like land reform) rather than the short-term electoral goals of traditional parties.
+                                </div>
+                            </div>
+
+                            <!-- Q9 -->
+                            <div class="quiz-item" data-id="9">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">9. A citizen files a complaint at the Barangay Hall regarding a neighbor's property line dispute. This highlights the role of the Barangay as:</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">A Military Outpost</button>
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">The Frontline Planning and Justice Unit</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">A purely ceremonial branch</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> The Local Government Code positions the Barangay as the primary unit for settling local disputes through the Lupon Tagapamayapa.
+                                </div>
+                            </div>
+
+                            <!-- Q10 -->
+                            <div class="quiz-item" data-id="10">
+                                <p class="text-2xl font-bold mb-6 text-blue-400">10. Why is "turncoatism" (switching parties after an election) common among PH politicians but rare in mass movements?</p>
+                                <div class="grid gap-4">
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Traditional parties have strict ideologies</button>
+                                    <button onclick="handleQuiz(this, true)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">Traditional parties are based on personality/patronage, not platforms</button>
+                                    <button onclick="handleQuiz(this, false)" class="quiz-option text-left p-6 rounded-2xl bg-slate-800 text-lg">The Constitution forbids switching parties</button>
+                                </div>
+                                <div class="rationale mt-6 p-8 bg-blue-900/40 rounded-2xl text-base leading-relaxed text-blue-100 italic">
+                                    <strong>Rationale:</strong> Because elite-led parties are centered on access to government funds and names rather than ideological platforms, members "migrate" to the party of the current winner to maintain power.
+                                </div>
+                            </div>
+
+                            <div class="text-center pt-16">
+                                <button onclick="location.reload()" class="bg-blue-600 hover:bg-blue-700 text-white font-black py-5 px-16 rounded-full text-xl shadow-lg transition-all transform hover:scale-105 active:scale-95">Restart E-Module Assessment</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script>
+        function handleQuiz(btn, isCorrect) {
+            const container = btn.closest('.quiz-item');
+            const rationale = container.querySelector('.rationale');
+            const options = container.querySelectorAll('.quiz-option');
+
+            options.forEach(opt => opt.classList.add('pointer-events-none', 'opacity-40'));
+            
+            btn.classList.remove('opacity-40');
+            if (isCorrect) {
+                btn.classList.add('bg-green-600', 'border-green-400', 'text-white');
+            } else {
+                btn.classList.add('bg-red-700', 'border-red-500', 'text-white');
+            }
+
+            rationale.style.display = 'block';
+        }
+
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navItems = document.querySelectorAll('.nav-item');
+            
+            let current = "";
+            sections.forEach(section => {
+                const top = section.offsetTop;
+                if (pageYOffset >= top - 300) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navItems.forEach(item => {
+                item.classList.remove('active-nav');
+                if (item.getAttribute('href').substring(1) === current) {
+                    item.classList.add('active-nav');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
